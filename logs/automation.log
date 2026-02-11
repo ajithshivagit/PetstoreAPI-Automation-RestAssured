@@ -1,0 +1,188 @@
+11:02:26.447 [main] DEBUG api.test.UserTests - debugging.....
+11:02:26.553 [main] INFO  api.test.UserTests - ********** Creating user  ***************
+11:02:41.085 [main] INFO  api.test.UserTests - **********User is created  ***************
+11:02:41.178 [main] INFO  api.test.UserTests - ********** Reading User Info ***************
+11:02:45.851 [main] INFO  api.test.UserTests - **********User info  is displayed ***************
+11:02:45.859 [main] INFO  api.test.UserTests - ********** Updating User ***************
+11:02:49.423 [main] INFO  api.test.UserTests - ********** User updated ***************
+11:02:53.332 [main] INFO  api.test.UserTests - **********   Deleting User  ***************
+11:02:55.556 [main] INFO  api.test.UserTests - ********** User deleted ***************
+11:05:19.323 [main] INFO  api.test.UserTests - ********** Creating user  ***************
+11:05:30.360 [main] INFO  api.test.UserTests - **********User is created  ***************
+11:05:30.437 [main] INFO  api.test.UserTests - ********** Reading User Info ***************
+11:05:32.057 [main] INFO  api.test.UserTests - **********User info  is displayed ***************
+11:05:32.066 [main] INFO  api.test.UserTests - ********** Updating User ***************
+11:05:33.377 [main] INFO  api.test.UserTests - ********** User updated ***************
+11:05:34.646 [main] INFO  api.test.UserTests - **********   Deleting User  ***************
+11:05:35.847 [main] INFO  api.test.UserTests - ********** User deleted ***************
+11:46:25.051 [main] DEBUG api.test.UserTests2 - debugging.....
+11:46:25.093 [main] INFO  api.test.UserTests2 - ********** Creating user  ***************
+11:46:33.348 [main] INFO  api.test.UserTests2 - **********User is creatged  ***************
+11:46:33.388 [main] INFO  api.test.UserTests2 - ********** Reading User Info ***************
+11:46:35.027 [main] INFO  api.test.UserTests2 - **********User info  is displayed ***************
+11:46:35.040 [main] INFO  api.test.UserTests2 - ********** Updating User ***************
+11:46:36.347 [main] INFO  api.test.UserTests2 - ********** User updated ***************
+11:46:37.652 [main] INFO  api.test.UserTests2 - **********   Deleting User  ***************
+11:46:38.912 [main] INFO  api.test.UserTests2 - ********** User deleted ***************
+12:04:46.148 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:46.162 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:46.166 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:47.389 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:47.855 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:47.858 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:47.861 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:47.923 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:47.976 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:47.981 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:47.984 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:48.028 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:48.206 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:48.212 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:48.219 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:48.282 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:48.354 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:48.368 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:48.370 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:48.411 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:48.461 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:48.464 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:48.470 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:48.531 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:48.579 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:48.582 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:48.585 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:48.625 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:48.674 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:48.677 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:48.679 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:48.751 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:48.810 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:48.813 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:48.817 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:48.877 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:48.952 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:48.956 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:48.960 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:49.011 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:49.088 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:49.090 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:49.092 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:49.134 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:49.174 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:49.180 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:49.181 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:49.212 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:49.258 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:49.260 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:49.262 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:49.293 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:49.401 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:49.407 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:49.409 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:49.468 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:49.557 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:49.560 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:49.562 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:49.605 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:49.674 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:49.676 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:49.678 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:49.701 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:49.738 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:49.740 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:49.742 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:49.774 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:49.828 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:49.830 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:49.835 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:49.864 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:49.915 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:49.922 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:49.924 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:49.957 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:50.025 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:50.028 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:50.030 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:50.070 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:50.113 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:50.119 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:50.125 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:50.158 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:50.211 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:50.218 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:50.222 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:50.248 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:04:50.291 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:04:50.296 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:04:50.300 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:04:50.336 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:05:01.201 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:05:01.206 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:05:01.208 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:05:01.337 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:05:01.574 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:05:01.676 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:05:01.701 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:05:01.919 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:05:02.443 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:05:02.454 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:05:02.470 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:05:02.974 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:05:03.139 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:05:03.149 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:05:03.157 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:05:03.220 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:05:07.621 [main] DEBUG api.test.UserTests - debugging.....
+12:05:07.648 [main] INFO  api.test.UserTests - ********** Creating user  ***************
+12:05:09.041 [main] INFO  api.test.UserTests - **********User is created  ***************
+12:05:09.047 [main] INFO  api.test.UserTests - ********** Reading User Info ***************
+12:05:10.161 [main] INFO  api.test.UserTests - **********User info  is displayed ***************
+12:05:10.162 [main] INFO  api.test.UserTests - ********** Updating User ***************
+12:05:11.311 [main] INFO  api.test.UserTests - ********** User updated ***************
+12:05:12.487 [main] INFO  api.test.UserTests - **********   Deleting User  ***************
+12:05:13.659 [main] INFO  api.test.UserTests - ********** User deleted ***************
+12:10:56.422 [main] DEBUG api.test.UserTests2 - debugging.....
+12:10:56.467 [main] INFO  api.test.UserTests2 - ********** Creating user  ***************
+12:11:05.474 [main] INFO  api.test.UserTests2 - **********User is creatged  ***************
+12:11:05.510 [main] INFO  api.test.UserTests2 - ********** Reading User Info ***************
+12:11:06.785 [main] INFO  api.test.UserTests2 - **********User info  is displayed ***************
+12:11:06.792 [main] INFO  api.test.UserTests2 - ********** Updating User ***************
+12:11:07.934 [main] INFO  api.test.UserTests2 - ********** User updated ***************
+12:11:09.047 [main] INFO  api.test.UserTests2 - **********   Deleting User  ***************
+12:11:10.256 [main] INFO  api.test.UserTests2 - ********** User deleted ***************
+12:50:17.597 [main] DEBUG api.test.UserTests2 - debugging.....
+12:50:17.632 [main] INFO  api.test.UserTests2 - ********** Creating user  ***************
+12:50:25.987 [main] INFO  api.test.UserTests2 - **********User is creatged  ***************
+12:50:26.023 [main] INFO  api.test.UserTests2 - ********** Reading User Info ***************
+12:50:27.369 [main] INFO  api.test.UserTests2 - **********User info  is displayed ***************
+12:50:27.374 [main] INFO  api.test.UserTests2 - ********** Updating User ***************
+12:50:28.579 [main] INFO  api.test.UserTests2 - ********** User updated ***************
+12:50:29.800 [main] INFO  api.test.UserTests2 - **********   Deleting User  ***************
+12:50:31.005 [main] INFO  api.test.UserTests2 - ********** User deleted ***************
+14:33:21.158 [main] DEBUG api.test.UserTests2 - debugging.....
+14:33:21.221 [main] INFO  api.test.UserTests2 - ********** Creating user  ***************
+14:33:37.476 [main] INFO  api.test.UserTests2 - **********User is creatged  ***************
+14:33:37.574 [main] INFO  api.test.UserTests2 - ********** Reading User Info ***************
+14:33:39.745 [main] INFO  api.test.UserTests2 - **********User info  is displayed ***************
+14:33:39.774 [main] INFO  api.test.UserTests2 - ********** Updating User ***************
+14:33:42.189 [main] INFO  api.test.UserTests2 - ********** User updated ***************
+14:33:44.025 [main] INFO  api.test.UserTests2 - **********   Deleting User  ***************
+14:33:45.966 [main] INFO  api.test.UserTests2 - ********** User deleted ***************
+14:44:05.902 [main] DEBUG api.test.UserTests2 - debugging.....
+14:44:05.985 [main] INFO  api.test.UserTests2 - ********** Creating user  ***************
+14:44:19.607 [main] INFO  api.test.UserTests2 - **********User is creatged  ***************
+14:44:19.671 [main] INFO  api.test.UserTests2 - ********** Reading User Info ***************
+14:44:21.877 [main] INFO  api.test.UserTests2 - **********User info  is displayed ***************
+14:44:21.885 [main] INFO  api.test.UserTests2 - ********** Updating User ***************
+14:44:23.793 [main] INFO  api.test.UserTests2 - ********** User updated ***************
+14:44:25.564 [main] INFO  api.test.UserTests2 - **********   Deleting User  ***************
+14:44:27.698 [main] INFO  api.test.UserTests2 - ********** User deleted ***************
+14:48:11.328 [main] DEBUG api.test.UserTests2 - debugging.....
+14:48:11.392 [main] INFO  api.test.UserTests2 - ********** Creating user  ***************
+14:48:24.058 [main] INFO  api.test.UserTests2 - **********User is creatged  ***************
+14:48:24.110 [main] INFO  api.test.UserTests2 - ********** Reading User Info ***************
+14:48:26.216 [main] INFO  api.test.UserTests2 - **********User info  is displayed ***************
+14:48:26.220 [main] INFO  api.test.UserTests2 - ********** Updating User ***************
+14:48:28.444 [main] INFO  api.test.UserTests2 - ********** User updated ***************
+14:48:30.495 [main] INFO  api.test.UserTests2 - **********   Deleting User  ***************
+14:48:32.497 [main] INFO  api.test.UserTests2 - ********** User deleted ***************
